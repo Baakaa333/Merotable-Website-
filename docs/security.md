@@ -11,3 +11,8 @@ Overview of authentication, tenant isolation, and operational safeguards across 
 
 - Protected API routes scope every query and mutation to the authenticated user `restaurantId`.
 - Socket.io rooms namespace broadcasts by `rest_{restaurantId}_*` and `table_{tableId}_{sessionId}`.
+
+## Google OAuth Verification
+
+- Super Admin login enforces server-side Google ID token verification against `GOOGLE_CLIENT_ID` and `SUPERADMIN_EMAIL`.
+- Password-based login is explicitly disabled for Super Admin accounts.
