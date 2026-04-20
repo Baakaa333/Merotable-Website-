@@ -16,3 +16,8 @@ Overview of authentication, tenant isolation, and operational safeguards across 
 
 - Super Admin login enforces server-side Google ID token verification against `GOOGLE_CLIENT_ID` and `SUPERADMIN_EMAIL`.
 - Password-based login is explicitly disabled for Super Admin accounts.
+
+## Operational PIN & Payload Limits
+
+- Starting and ending a restaurant business day requires verifying a bcrypt-hashed 4–6 digit PIN.
+- Express disables `x-powered-by` and caps JSON request bodies at `5mb` with explicit `413` error handling.
