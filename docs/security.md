@@ -6,3 +6,8 @@ Overview of authentication, tenant isolation, and operational safeguards across 
 
 - Staff, kitchen, admin, and superadmin sessions use signed JWT bearer tokens.
 - Tokens are stored in browser `sessionStorage` so each browser tab holds an independent role session.
+
+## Multi-Tenant Data Boundaries
+
+- Protected API routes scope every query and mutation to the authenticated user `restaurantId`.
+- Socket.io rooms namespace broadcasts by `rest_{restaurantId}_*` and `table_{tableId}_{sessionId}`.
