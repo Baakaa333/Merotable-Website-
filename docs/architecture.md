@@ -11,3 +11,9 @@ MeroTable is a multi-tenant QR-based restaurant ordering and table operations pl
 ## Multi-Tenant Isolation
 
 Every operational collection (`Table`, `MenuItem`, `Order`, `StaffCall`, `BillHistory`, `DayHistory`) carries a required `restaurantId` index so queries and WebSocket events stay strictly isolated per tenant.
+
+## Request Lifecycle
+
+1. Diners scan a table QR code (`/r/:slug/t/:qrToken`) without creating an account.
+2. Orders write to MongoDB and broadcast immediately to kitchen and staff rooms.
+3. Status transitions propagate back to the guest Order Tracker in real time.
