@@ -1,4 +1,6 @@
-/** @type {import('tailwindcss').Config} */
+/**
+ * Tailwind CSS theme tokens configuring typography, brand palette, and responsive content globs.
+ */
 export default {
   content: ['./index.html', './src/**/*.{js,jsx}'],
   theme: {
