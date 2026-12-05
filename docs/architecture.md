@@ -22,3 +22,7 @@ Every operational collection (`Table`, `MenuItem`, `Order`, `StaffCall`, `BillHi
 
 - Staff, kitchen, admin, and superadmin tokens use per-tab `sessionStorage` via Zustand so multiple roles can be tested side-by-side in separate browser tabs.
 - Guest carts persist per table QR token.
+
+## Media Handling
+
+Admin menu item images support gallery uploads and live camera capture, compressed client-side to 600px JPEG payloads within the 5 MB JSON body limit.
