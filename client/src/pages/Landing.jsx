@@ -1,4 +1,7 @@
-﻿import { useEffect, useRef, useState } from 'react';
+/**
+ * Public MeroTable marketing landing page driven by live SiteConfig CMS content.
+ */
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
