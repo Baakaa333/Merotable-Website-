@@ -1,3 +1,6 @@
+/**
+ * Vite dev server configuration with LAN host binding and same-origin API/Socket.io proxies.
+ */
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
