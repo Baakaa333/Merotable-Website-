@@ -26,3 +26,7 @@ Every operational collection (`Table`, `MenuItem`, `Order`, `StaffCall`, `BillHi
 ## Media Handling
 
 Admin menu item images support gallery uploads and live camera capture, compressed client-side to 600px JPEG payloads within the 5 MB JSON body limit.
+
+## Bootstrap & Seeding
+
+Running `npm run seed` inside `server/` idempotently ensures the Super Admin account record exists without touching tenant restaurant data.
