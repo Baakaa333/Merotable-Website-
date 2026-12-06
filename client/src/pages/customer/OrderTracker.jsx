@@ -1,4 +1,7 @@
-﻿import { Check, ChefHat, Clock, ConciergeBell, ReceiptText, UtensilsCrossed } from 'lucide-react';
+/**
+ * Live guest order progress stepper and itemized running table bill view.
+ */
+import { Check, ChefHat, Clock, ConciergeBell, ReceiptText, UtensilsCrossed } from 'lucide-react';
 import { CALL_LABELS, formatMoney, formatTime, shortId } from '../../lib/format.js';
 import { EmptyState } from '../../components/ui.jsx';
 
