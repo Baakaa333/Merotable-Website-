@@ -1,4 +1,7 @@
-﻿import { useEffect, useState } from 'react';
+/**
+ * Live public website CMS editor inside Super Admin for hero copy, about section, partners, and socials.
+ */
+import { useEffect, useState } from 'react';
 import { ExternalLink, Plus, Save, Trash2 } from 'lucide-react';
 import api, { errMsg } from '../../lib/api.js';
 import { toast } from '../../store/toastStore.js';
