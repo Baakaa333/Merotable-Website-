@@ -1,4 +1,7 @@
-﻿import { BellRing, Check, Droplets, LifeBuoy, Receipt, Utensils } from 'lucide-react';
+/**
+ * Quick table assistance modal for requesting water, bill settlement, or floor staff support.
+ */
+import { BellRing, Check, Droplets, LifeBuoy, Receipt, Utensils } from 'lucide-react';
 import Modal from '../../components/Modal.jsx';
 import { CALL_LABELS } from '../../lib/format.js';
 
