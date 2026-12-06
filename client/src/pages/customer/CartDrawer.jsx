@@ -1,4 +1,7 @@
-﻿import { Minus, Plus, ShoppingBag, Trash2, UtensilsCrossed } from 'lucide-react';
+/**
+ * Slide-up guest cart sheet allowing quantity adjustments, dish notes, and one-tap order confirmation.
+ */
+import { Minus, Plus, ShoppingBag, Trash2, UtensilsCrossed } from 'lucide-react';
 import Modal from '../../components/Modal.jsx';
 import { VegBadge } from '../../components/ui.jsx';
 import { formatMoney } from '../../lib/format.js';
