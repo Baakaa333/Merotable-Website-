@@ -1,4 +1,7 @@
-﻿import { useCallback, useEffect, useRef, useState } from 'react';
+/**
+ * Floor staff command view featuring priority guest calls, ready dishes, table map, and bill settlement.
+ */
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
   BellRing,
