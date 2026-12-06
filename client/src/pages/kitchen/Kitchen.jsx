@@ -1,4 +1,7 @@
-﻿import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+/**
+ * Real-time Kitchen Display System (KDS) with audio alerts, SLA color timers, and stock toggles.
+ */
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Bell, ChefHat, Flame, Search, UtensilsCrossed } from 'lucide-react';
 import DashboardLayout from '../../components/DashboardLayout.jsx';
 import Modal from '../../components/Modal.jsx';
