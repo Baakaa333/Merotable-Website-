@@ -1,4 +1,7 @@
-﻿import { useCallback, useEffect, useState } from 'react';
+/**
+ * Platform Super Admin console for restaurant provisioning, subscription status, and onboarding leads.
+ */
+import { useCallback, useEffect, useState } from 'react';
 import { Building2, Globe, Plus, Power, Trash2 } from 'lucide-react';
 import DashboardLayout from '../../components/DashboardLayout.jsx';
 import Modal, { ConfirmDialog } from '../../components/Modal.jsx';
