@@ -1,4 +1,7 @@
-﻿import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+/**
+ * QR table digital menu supporting category filters, search, optional Google Sign-In, and draggable Call Staff.
+ */
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useParams } from 'react-router-dom';
 import {
   BellRing,
