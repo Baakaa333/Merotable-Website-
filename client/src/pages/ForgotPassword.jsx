@@ -1,4 +1,7 @@
-﻿import { useState } from 'react';
+/**
+ * Six-digit verification code password recovery flow for restaurant admin, kitchen, and staff users.
+ */
+import { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { ArrowLeft } from 'lucide-react';
 import Logo from '../components/Logo.jsx';
