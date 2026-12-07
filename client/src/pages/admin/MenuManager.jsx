@@ -1,4 +1,7 @@
-﻿import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+/**
+ * Menu item CRUD interface with gallery image upload, live camera capture, and stock switches.
+ */
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Camera, ImagePlus, Pencil, Plus, Search, Trash2, UtensilsCrossed, X } from 'lucide-react';
 import api, { errMsg } from '../../lib/api.js';
 import { useAuthStore } from '../../store/authStore.js';
