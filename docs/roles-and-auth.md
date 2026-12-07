@@ -30,3 +30,7 @@ MeroTable enforces strict role-based access control across five distinct actor t
 ## Password Recovery
 
 Staff, kitchen, and admin users can request a 6-digit reset code from `/forgot-password` to set a new password.
+
+## Session Storage Strategy
+
+Per-tab `sessionStorage` prevents cross-tab token overwrites when running Admin, Kitchen, and Staff dashboards simultaneously on one workstation.
