@@ -1,4 +1,7 @@
-﻿import { useState } from 'react';
+/**
+ * Restaurant Admin shell hosting PIN-gated Start/End Day controls and live incoming order alerts.
+ */
+import { useState } from 'react';
 import { KeyRound, LayoutDashboard, LayoutGrid, Moon, ReceiptText, Settings as SettingsIcon, Sun, UtensilsCrossed, Users } from 'lucide-react';
 import DashboardLayout from '../../components/DashboardLayout.jsx';
 import Modal from '../../components/Modal.jsx';
