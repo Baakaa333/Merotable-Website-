@@ -1,4 +1,7 @@
-﻿import { useCallback, useEffect, useState } from 'react';
+/**
+ * Dining table and QR code generator tab supporting downloadable print-ready table cards.
+ */
+import { useCallback, useEffect, useState } from 'react';
 import { Download, ExternalLink, Eye, LayoutGrid, Plus, Printer, Trash2 } from 'lucide-react';
 import api, { errMsg } from '../../lib/api.js';
 import { useAuthStore } from '../../store/authStore.js';
