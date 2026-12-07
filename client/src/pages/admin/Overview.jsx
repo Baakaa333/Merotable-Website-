@@ -1,4 +1,7 @@
-﻿import { useCallback, useEffect, useState } from 'react';
+/**
+ * Admin overview tab displaying today KPIs, quick actions, active orders, and daily revenue history.
+ */
+import { useCallback, useEffect, useState } from 'react';
 import { ArrowUpRight, CalendarCheck2, ClipboardList, LayoutGrid, UtensilsCrossed } from 'lucide-react';
 import api, { errMsg } from '../../lib/api.js';
 import { useAuthStore } from '../../store/authStore.js';
