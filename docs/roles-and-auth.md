@@ -11,3 +11,8 @@ MeroTable enforces strict role-based access control across five distinct actor t
 
 - Provisioned by Super Admin and authenticates with email + password.
 - Controls business day opening/closing via 4–6 digit PIN, menu items, QR tables, team accounts, and billing.
+
+## Kitchen Staff
+
+- Created by Restaurant Admin under Team settings.
+- Operates the live Kitchen Display System (`/kitchen`), advancing tickets from `placed` to `preparing` and `ready`, and toggling dish stock.
