@@ -16,3 +16,8 @@ MeroTable enforces strict role-based access control across five distinct actor t
 
 - Created by Restaurant Admin under Team settings.
 - Operates the live Kitchen Display System (`/kitchen`), advancing tickets from `placed` to `preparing` and `ready`, and toggling dish stock.
+
+## Floor Staff
+
+- Created by Restaurant Admin under Team settings.
+- Responds to guest calls, delivers `ready` dishes (`served`), cancels erroneous line items, and settles/clears table bills.
