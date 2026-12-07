@@ -26,3 +26,7 @@ MeroTable enforces strict role-based access control across five distinct actor t
 
 - Zero-login QR ordering by default when scanning a table link.
 - Optional Google Sign-In attaches customer display name and profile to table orders.
+
+## Password Recovery
+
+Staff, kitchen, and admin users can request a 6-digit reset code from `/forgot-password` to set a new password.
