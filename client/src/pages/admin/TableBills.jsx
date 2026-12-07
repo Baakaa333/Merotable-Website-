@@ -1,4 +1,7 @@
-﻿import { useCallback, useEffect, useState } from 'react';
+/**
+ * Admin table billing view supporting itemized inspection, item cancellation, receipt printing, and history.
+ */
+import { useCallback, useEffect, useState } from 'react';
 import { History, LayoutGrid, Printer, ReceiptText, RotateCcw, XCircle } from 'lucide-react';
 import api, { errMsg } from '../../lib/api.js';
 import { useAuthStore } from '../../store/authStore.js';
