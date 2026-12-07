@@ -6,3 +6,8 @@ MeroTable enforces strict role-based access control across five distinct actor t
 
 - Authenticates exclusively through compulsory Google OAuth (`/login?role=superadmin`).
 - Provisions restaurant tenants, manages subscriptions, reviews inquiries, and edits public website content.
+
+## Restaurant Admin
+
+- Provisioned by Super Admin and authenticates with email + password.
+- Controls business day opening/closing via 4–6 digit PIN, menu items, QR tables, team accounts, and billing.
