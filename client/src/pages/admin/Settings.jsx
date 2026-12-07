@@ -1,4 +1,7 @@
-﻿import { useEffect, useState } from 'react';
+/**
+ * Restaurant profile settings tab managing currency, branding, and custom Start/End Day PIN.
+ */
+import { useEffect, useState } from 'react';
 import { Save } from 'lucide-react';
 import api, { errMsg } from '../../lib/api.js';
 import { useAuthStore } from '../../store/authStore.js';
