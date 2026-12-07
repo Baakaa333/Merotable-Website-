@@ -21,3 +21,8 @@ MeroTable enforces strict role-based access control across five distinct actor t
 
 - Created by Restaurant Admin under Team settings.
 - Responds to guest calls, delivers `ready` dishes (`served`), cancels erroneous line items, and settles/clears table bills.
+
+## Guests / Customers
+
+- Zero-login QR ordering by default when scanning a table link.
+- Optional Google Sign-In attaches customer display name and profile to table orders.
