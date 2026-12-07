@@ -1,4 +1,7 @@
-﻿import { useCallback, useEffect, useState } from 'react';
+/**
+ * Restaurant team management tab for creating staff and kitchen accounts and switching roles.
+ */
+import { useCallback, useEffect, useState } from 'react';
 import { Trash2, UserPlus, Users } from 'lucide-react';
 import api, { errMsg } from '../../lib/api.js';
 import { toast } from '../../store/toastStore.js';
