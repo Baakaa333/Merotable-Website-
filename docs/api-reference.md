@@ -74,3 +74,8 @@ All endpoints are prefixed with `/api` and return JSON responses.
 
 - `GET /api/superadmin/restaurants`, `POST /api/superadmin/restaurants` — Lists and provisions tenant restaurants + admin users.
 - `PATCH /api/superadmin/restaurants/:id/status` — Toggles `active` / `suspended` subscription status.
+
+## Super Admin Inbox & CMS
+
+- `GET /api/superadmin/onboarding-requests`, `PATCH /api/superadmin/onboarding-requests/:id` — Reviews incoming contact leads.
+- `GET /api/superadmin/site-config`, `PUT /api/superadmin/site-config` — Reads and updates public website CMS fields.
