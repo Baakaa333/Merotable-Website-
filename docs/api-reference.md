@@ -60,3 +60,8 @@ All endpoints are prefixed with `/api` and return JSON responses.
 - `GET /api/admin/bill-history` — Lists archived settled table bills.
 - `POST /api/admin/tables` — Creates a new numbered table with generated QR token.
 - `DELETE /api/admin/tables/:id` — Deletes an unoccupied table.
+
+## Admin Menu & Team CRUD
+
+- `POST /api/admin/menu`, `PUT /api/admin/menu/:id`, `DELETE /api/admin/menu/:id` — Manages dishes and photos.
+- `GET /api/admin/team`, `POST /api/admin/team`, `PATCH /api/admin/team/:id`, `DELETE /api/admin/team/:id` — Manages staff and kitchen users.
