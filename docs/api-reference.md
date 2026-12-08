@@ -38,3 +38,8 @@ All endpoints are prefixed with `/api` and return JSON responses.
 
 - `GET /api/calls` — Lists pending guest assistance calls.
 - `PATCH /api/calls/:id/resolve` — Marks a guest table call resolved and notifies floor dashboards.
+
+## Table Endpoints (`/api/tables`)
+
+- `GET /api/tables` — Returns tenant tables enriched with active session orders, item counts, and running bill totals.
+- `POST /api/tables/:id/clear` — Archives settled session bill into `BillHistory` and rotates table session.
