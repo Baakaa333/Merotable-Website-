@@ -48,3 +48,9 @@ All endpoints are prefixed with `/api` and return JSON responses.
 
 - `GET /api/menu` — Lists tenant menu catalog.
 - `PATCH /api/menu/:id/availability` — Toggles `isAvailable` stock state in real time.
+
+## Admin Overview & Day Control (`/api/admin`)
+
+- `GET /api/admin/overview` — Aggregates today orders, revenue, recent activity, and `DayHistory`.
+- `POST /api/admin/day/start` — Verifies PIN and opens ordering for the business day.
+- `POST /api/admin/day/end` — Verifies PIN, archives daily metrics to `DayHistory`, and closes ordering.
