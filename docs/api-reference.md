@@ -16,3 +16,8 @@ All endpoints are prefixed with `/api` and return JSON responses.
 
 - `POST /api/auth/forgot-password` — Issues a time-limited 6-digit reset code.
 - `POST /api/auth/reset-password` — Verifies reset code and updates password hash.
+
+## Public Website Endpoints (`/api/public`)
+
+- `GET /api/public/site-config` — Fetches live landing page CMS configuration.
+- `POST /api/public/onboarding-requests` — Submits a restaurant partnership inquiry from `/contact`.
