@@ -79,3 +79,7 @@ All endpoints are prefixed with `/api` and return JSON responses.
 
 - `GET /api/superadmin/onboarding-requests`, `PATCH /api/superadmin/onboarding-requests/:id` — Reviews incoming contact leads.
 - `GET /api/superadmin/site-config`, `PUT /api/superadmin/site-config` — Reads and updates public website CMS fields.
+
+## Error Response Format
+
+Errors return `{ message, code? }` with semantic HTTP codes (`400` validation, `401` auth, `403` role/day/subscription gate, `404` missing route, `409` duplicate key, `413` oversized payload).
