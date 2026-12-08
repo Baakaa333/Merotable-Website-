@@ -69,3 +69,8 @@ All endpoints are prefixed with `/api` and return JSON responses.
 ## Admin Settings
 
 - `PATCH /api/admin/settings` — Updates restaurant name, contact details, currency, and custom 4–6 digit day PIN.
+
+## Super Admin Endpoints (`/api/superadmin`)
+
+- `GET /api/superadmin/restaurants`, `POST /api/superadmin/restaurants` — Lists and provisions tenant restaurants + admin users.
+- `PATCH /api/superadmin/restaurants/:id/status` — Toggles `active` / `suspended` subscription status.
