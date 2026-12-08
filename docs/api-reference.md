@@ -54,3 +54,9 @@ All endpoints are prefixed with `/api` and return JSON responses.
 - `GET /api/admin/overview` — Aggregates today orders, revenue, recent activity, and `DayHistory`.
 - `POST /api/admin/day/start` — Verifies PIN and opens ordering for the business day.
 - `POST /api/admin/day/end` — Verifies PIN, archives daily metrics to `DayHistory`, and closes ordering.
+
+## Admin Billing & Table Management
+
+- `GET /api/admin/bill-history` — Lists archived settled table bills.
+- `POST /api/admin/tables` — Creates a new numbered table with generated QR token.
+- `DELETE /api/admin/tables/:id` — Deletes an unoccupied table.
