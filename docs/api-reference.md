@@ -43,3 +43,8 @@ All endpoints are prefixed with `/api` and return JSON responses.
 
 - `GET /api/tables` — Returns tenant tables enriched with active session orders, item counts, and running bill totals.
 - `POST /api/tables/:id/clear` — Archives settled session bill into `BillHistory` and rotates table session.
+
+## Menu Availability Endpoints (`/api/menu`)
+
+- `GET /api/menu` — Lists tenant menu catalog.
+- `PATCH /api/menu/:id/availability` — Toggles `isAvailable` stock state in real time.
