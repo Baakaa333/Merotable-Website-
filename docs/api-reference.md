@@ -21,3 +21,9 @@ All endpoints are prefixed with `/api` and return JSON responses.
 
 - `GET /api/public/site-config` — Fetches live landing page CMS configuration.
 - `POST /api/public/onboarding-requests` — Submits a restaurant partnership inquiry from `/contact`.
+
+## Public Guest QR Endpoints
+
+- `GET /api/public/r/:slug/t/:qrToken` — Resolves restaurant, active table session, menu items, and open orders.
+- `POST /api/public/r/:slug/t/:qrToken/orders` — Places a new guest order when the business day is open.
+- `POST /api/public/r/:slug/t/:qrToken/calls` — Sends a water, bill, or assistance call to floor staff.
