@@ -33,3 +33,8 @@ All endpoints are prefixed with `/api` and return JSON responses.
 - `GET /api/orders` — Lists active orders for the authenticated tenant.
 - `PATCH /api/orders/:id/status` — Transitions order status (`placed`, `preparing`, `ready`, `served`, `cancelled`).
 - `DELETE /api/orders/:id/items/:itemIndex` — Cancels a single line item from an order (staff/admin).
+
+## Staff Call Endpoints (`/api/calls`)
+
+- `GET /api/calls` — Lists pending guest assistance calls.
+- `PATCH /api/calls/:id/resolve` — Marks a guest table call resolved and notifies floor dashboards.
