@@ -27,3 +27,9 @@ All endpoints are prefixed with `/api` and return JSON responses.
 - `GET /api/public/r/:slug/t/:qrToken` — Resolves restaurant, active table session, menu items, and open orders.
 - `POST /api/public/r/:slug/t/:qrToken/orders` — Places a new guest order when the business day is open.
 - `POST /api/public/r/:slug/t/:qrToken/calls` — Sends a water, bill, or assistance call to floor staff.
+
+## Order Endpoints (`/api/orders`)
+
+- `GET /api/orders` — Lists active orders for the authenticated tenant.
+- `PATCH /api/orders/:id/status` — Transitions order status (`placed`, `preparing`, `ready`, `served`, `cancelled`).
+- `DELETE /api/orders/:id/items/:itemIndex` — Cancels a single line item from an order (staff/admin).
