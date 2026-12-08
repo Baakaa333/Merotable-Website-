@@ -65,3 +65,7 @@ All endpoints are prefixed with `/api` and return JSON responses.
 
 - `POST /api/admin/menu`, `PUT /api/admin/menu/:id`, `DELETE /api/admin/menu/:id` — Manages dishes and photos.
 - `GET /api/admin/team`, `POST /api/admin/team`, `PATCH /api/admin/team/:id`, `DELETE /api/admin/team/:id` — Manages staff and kitchen users.
+
+## Admin Settings
+
+- `PATCH /api/admin/settings` — Updates restaurant name, contact details, currency, and custom 4–6 digit day PIN.
