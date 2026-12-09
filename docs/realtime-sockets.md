@@ -18,3 +18,9 @@ MeroTable uses Socket.io rooms to synchronize guests, kitchen displays, floor st
 - `order:new` — Emitted when a guest confirms an order or requests water.
 - `order:updated` — Emitted on status transitions or partial line-item cancellations.
 - `order:deleted` — Emitted when all items in an order are removed.
+
+## Table & Call Broadcast Events
+
+- `call:new` / `call:resolved` — Synchronizes priority guest assistance alerts across floor staff.
+- `table:cleared` / `table:deleted` — Resets guest session state and refreshes floor table maps.
+- `day:updated` — Notifies connected clients when the restaurant opens or closes the business day.
