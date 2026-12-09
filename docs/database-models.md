@@ -6,3 +6,8 @@ MeroTable stores operational and CMS records in MongoDB via Mongoose schemas und
 
 - `Restaurant` — Stores `name`, `slug`, `currency`, `subscriptionStatus`, `isDayOpen`, `dayStartedAt`, `dayEndedAt`, and `dayPinHash`.
 - `User` — Stores `name`, `email`, `role`, `restaurantId`, `authProvider`, `googleId`, and reset code metadata.
+
+## Table & MenuItem Schemas
+
+- `Table` — Tracks `number`, `qrToken`, `currentSessionId`, and `status` (`available` / `occupied`).
+- `MenuItem` — Tracks `name`, `category`, `price`, `imageUrl`, `isVeg`, `isAvailable`, and `isDeleted`.
