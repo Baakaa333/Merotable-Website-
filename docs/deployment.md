@@ -11,3 +11,7 @@ Steps to configure and run MeroTable in local development and production environ
 ## Backend Environment (`server/.env`)
 
 Copy `server/.env.example` to `server/.env` and configure `PORT`, `MONGO_URI`, `JWT_SECRET`, `CLIENT_URL`, `GOOGLE_CLIENT_ID`, and `SUPERADMIN_EMAIL`.
+
+## Frontend Environment (`client/.env`)
+
+Copy `client/.env.example` to `client/.env` and set `VITE_API_URL`, `VITE_SOCKET_URL`, and `VITE_GOOGLE_CLIENT_ID` matching the server.
