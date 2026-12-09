@@ -21,3 +21,8 @@ MeroTable stores operational and CMS records in MongoDB via Mongoose schemas und
 
 - `BillHistory` — Immutable snapshot of settled table sessions (`tableNumber`, `items`, `total`, `clearedBy`, `clearedAt`).
 - `DayHistory` — End-of-day ledger storing `startedAt`, `endedAt`, `ordersCount`, and `revenue`.
+
+## SiteConfig & OnboardingRequest Schemas
+
+- `SiteConfig` — Public marketing copy, partner showcase arrays, and Itahari contact channels.
+- `OnboardingRequest` — Incoming prospective restaurant contact submissions.
