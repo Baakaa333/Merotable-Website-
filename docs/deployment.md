@@ -7,3 +7,7 @@ Steps to configure and run MeroTable in local development and production environ
 - Node.js `>= 18`
 - MongoDB `>= 6.0` running locally (`mongodb://127.0.0.1:27017/merotable`) or MongoDB Atlas
 - Google Cloud OAuth 2.0 Web Client ID for Super Admin and optional customer sign-in
+
+## Backend Environment (`server/.env`)
+
+Copy `server/.env.example` to `server/.env` and configure `PORT`, `MONGO_URI`, `JWT_SECRET`, `CLIENT_URL`, `GOOGLE_CLIENT_ID`, and `SUPERADMIN_EMAIL`.
