@@ -11,3 +11,8 @@ MeroTable stores operational and CMS records in MongoDB via Mongoose schemas und
 
 - `Table` — Tracks `number`, `qrToken`, `currentSessionId`, and `status` (`available` / `occupied`).
 - `MenuItem` — Tracks `name`, `category`, `price`, `imageUrl`, `isVeg`, `isAvailable`, and `isDeleted`.
+
+## Order & StaffCall Schemas
+
+- `Order` — Embeds line items (`name`, `price`, `quantity`, `notes`), `total`, `status`, `sessionId`, and optional customer info.
+- `StaffCall` — Tracks `type` (`water`, `bill`, `help`), `status`, and resolution timestamps.
