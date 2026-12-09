@@ -12,3 +12,9 @@ MeroTable uses Socket.io rooms to synchronize guests, kitchen displays, floor st
 
 - `join:staff` / `join:kitchen` — Joins authenticated tenant operational rooms.
 - `join:table` — Subscribes a guest browser tab to `table_{tableId}_{sessionId}`.
+
+## Order Broadcast Events
+
+- `order:new` — Emitted when a guest confirms an order or requests water.
+- `order:updated` — Emitted on status transitions or partial line-item cancellations.
+- `order:deleted` — Emitted when all items in an order are removed.
