@@ -16,3 +16,8 @@ MeroTable stores operational and CMS records in MongoDB via Mongoose schemas und
 
 - `Order` — Embeds line items (`name`, `price`, `quantity`, `notes`), `total`, `status`, `sessionId`, and optional customer info.
 - `StaffCall` — Tracks `type` (`water`, `bill`, `help`), `status`, and resolution timestamps.
+
+## BillHistory & DayHistory Schemas
+
+- `BillHistory` — Immutable snapshot of settled table sessions (`tableNumber`, `items`, `total`, `clearedBy`, `clearedAt`).
+- `DayHistory` — End-of-day ledger storing `startedAt`, `endedAt`, `ordersCount`, and `revenue`.
