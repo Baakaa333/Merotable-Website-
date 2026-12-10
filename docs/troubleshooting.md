@@ -5,3 +5,7 @@ Common issues and quick fixes when developing or operating MeroTable.
 ## Windows PowerShell `npm.ps1` Execution Policy
 
 If PowerShell blocks `npm` scripts with `PSSecurityException`, invoke `npm.cmd run dev` directly or run commands from Command Prompt (`cmd.exe`).
+
+## Stale Printed QR Codes After Tunnel Restart
+
+Quick tunnels generate a new `*.trycloudflare.com` hostname on restart. Update `CLIENT_URL` in `server/.env`, restart the API, and re-download table QR cards from Admin -> Tables.
