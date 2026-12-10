@@ -1,3 +1,6 @@
+/**
+ * Singleton CMS configuration model backing public landing page copy, partners, and social links.
+ */
 import mongoose from 'mongoose';
 
 const showcaseItemSchema = new mongoose.Schema(
