@@ -1,3 +1,6 @@
+/**
+ * Archived table bill snapshot saved whenever staff or admin settles and clears an active table.
+ */
 import mongoose from 'mongoose';
 
 const billItemSchema = new mongoose.Schema(
