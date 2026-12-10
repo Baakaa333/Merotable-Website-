@@ -1,3 +1,6 @@
+/**
+ * Guest table order model tracking itemized dishes, preparation lifecycle, and session association.
+ */
 import mongoose from 'mongoose';
 
 const orderItemSchema = new mongoose.Schema(
