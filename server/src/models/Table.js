@@ -1,3 +1,6 @@
+/**
+ * Dining table model storing QR token, active guest session ID, and occupancy status.
+ */
 import mongoose from 'mongoose';
 
 const tableSchema = new mongoose.Schema(
