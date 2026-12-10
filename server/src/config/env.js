@@ -1,3 +1,6 @@
+/**
+ * Environment loader resolving CORS origins, LAN QR base URLs, JWT settings, and OAuth client IDs.
+ */
 import os from 'os';
 import dotenv from 'dotenv';
 
