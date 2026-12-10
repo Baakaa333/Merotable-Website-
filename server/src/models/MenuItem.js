@@ -1,3 +1,6 @@
+/**
+ * Restaurant menu item model supporting categories, dietary tags, availability, and soft deletion.
+ */
 import mongoose from 'mongoose';
 
 const menuItemSchema = new mongoose.Schema(
