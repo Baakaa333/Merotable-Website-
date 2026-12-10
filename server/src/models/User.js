@@ -1,3 +1,6 @@
+/**
+ * Multi-role user model covering superadmin, admin, kitchen, staff, and optional customer accounts.
+ */
 import mongoose from 'mongoose';
 
 const userSchema = new mongoose.Schema(
