@@ -1,3 +1,6 @@
+/**
+ * Public restaurant inquiry submission model reviewed from the Super Admin inbox.
+ */
 import mongoose from 'mongoose';
 
 const onboardingRequestSchema = new mongoose.Schema(
