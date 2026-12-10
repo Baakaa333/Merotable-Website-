@@ -9,3 +9,7 @@ If PowerShell blocks `npm` scripts with `PSSecurityException`, invoke `npm.cmd r
 ## Stale Printed QR Codes After Tunnel Restart
 
 Quick tunnels generate a new `*.trycloudflare.com` hostname on restart. Update `CLIENT_URL` in `server/.env`, restart the API, and re-download table QR cards from Admin -> Tables.
+
+## Guest Ordering Blocked (`DAY_CLOSED`)
+
+If guests see that ordering is closed, open Admin and click **Start the Day** using the restaurant 4–6 digit PIN (default `1234`, configurable in Settings).
