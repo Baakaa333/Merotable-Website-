@@ -1,3 +1,6 @@
+/**
+ * Real-time guest assistance request model for water, bill, and general table service calls.
+ */
 import mongoose from 'mongoose';
 
 const staffCallSchema = new mongoose.Schema(
