@@ -1,3 +1,6 @@
+/**
+ * Daily operating summary model recording total orders and revenue when a business day closes.
+ */
 import mongoose from 'mongoose';
 
 const dayHistorySchema = new mongoose.Schema(
