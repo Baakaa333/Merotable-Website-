@@ -1,3 +1,6 @@
+/**
+ * JWT authentication and role-guard middleware enforcing tenant isolation across protected API routes.
+ */
 import jwt from 'jsonwebtoken';
 import User from '../models/User.js';
 import { env } from '../config/env.js';
