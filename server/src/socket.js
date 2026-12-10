@@ -1,3 +1,6 @@
+/**
+ * Socket.io server managing tenant-isolated kitchen, staff, and per-table guest session rooms.
+ */
 import { Server } from 'socket.io';
 import Table from './models/Table.js';
 import { corsOrigin } from './config/env.js';
