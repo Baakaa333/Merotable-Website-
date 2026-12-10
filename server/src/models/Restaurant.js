@@ -1,3 +1,6 @@
+/**
+ * Tenant restaurant model with subscription status, branding, and daily PIN controls.
+ */
 import mongoose from 'mongoose';
 
 const restaurantSchema = new mongoose.Schema(
