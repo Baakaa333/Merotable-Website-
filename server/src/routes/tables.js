@@ -1,3 +1,6 @@
+/**
+ * Floor table map endpoints returning live session orders, running totals, and clear-table actions.
+ */
 import { Router } from 'express';
 import Table from '../models/Table.js';
 import Order from '../models/Order.js';
