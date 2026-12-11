@@ -1,3 +1,6 @@
+/**
+ * Interval clock hook driving live elapsed ticket timers on kitchen and staff dashboards.
+ */
 import { useEffect, useState } from 'react';
 
 /** Returns Date.now(), refreshed every `ms` - drives live elapsed-time counters. */
