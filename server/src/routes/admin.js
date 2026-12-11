@@ -1,3 +1,6 @@
+/**
+ * Restaurant admin API for overview metrics, PIN-gated day start/end, menu CRUD, tables, and team.
+ */
 import { Router } from 'express';
 import bcrypt from 'bcryptjs';
 import QRCode from 'qrcode';
