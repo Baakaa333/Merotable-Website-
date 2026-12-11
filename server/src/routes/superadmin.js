@@ -1,3 +1,6 @@
+/**
+ * Super Admin API for multi-tenant provisioning, subscription suspension, leads, and website CMS.
+ */
 import { Router } from 'express';
 import bcrypt from 'bcryptjs';
 import Restaurant from '../models/Restaurant.js';
