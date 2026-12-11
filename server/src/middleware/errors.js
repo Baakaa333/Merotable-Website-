@@ -24,6 +24,9 @@ export const errorHandler = (err, req, res, next) => {
     return res.status(400).json({ message: Object.values(err.errors).map((e) => e.message).join(', ') });
   }
   if (err?.name === 'CastError') return res.status(400).json({ message: 'Invalid identifier' });
+  if (err?.type === 'entity.too.large') {
+    return res.status(413).json({ message: 'Uploaded payload is too large (max 5 MB)' });
+  }
   console.error(err);
   res.status(500).json({ message: 'Internal server error' });
 };
