@@ -1,3 +1,6 @@
+/**
+ * Optional customer Google Sign-In store persisting diner profile separately from staff sessions.
+ */
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 
