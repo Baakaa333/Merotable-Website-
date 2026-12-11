@@ -1,3 +1,6 @@
+/**
+ * Protected order management endpoints for kitchen ticket progression and per-item cancellations.
+ */
 import { Router } from 'express';
 import Order from '../models/Order.js';
 import { asyncHandler, HttpError, isValidObjectId } from '../utils/helpers.js';
