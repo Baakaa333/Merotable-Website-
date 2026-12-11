@@ -1,3 +1,6 @@
+/**
+ * Table lifecycle helpers for QR generation, session clearing, and archiving settled table bills.
+ */
 import Table from '../models/Table.js';
 import Order from '../models/Order.js';
 import StaffCall from '../models/StaffCall.js';
