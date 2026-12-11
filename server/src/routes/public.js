@@ -1,3 +1,6 @@
+/**
+ * Zero-login public endpoints for QR table menus, guest orders, staff calls, and onboarding inquiries.
+ */
 import { Router } from 'express';
 import Restaurant from '../models/Restaurant.js';
 import Table from '../models/Table.js';
