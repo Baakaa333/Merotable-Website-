@@ -1,3 +1,6 @@
+/**
+ * Managed Socket.io client hook handling room joins, reconnection, and automatic listener cleanup.
+ */
 import { useEffect, useRef, useState } from 'react';
 import { io } from 'socket.io-client';
 import { SOCKET_URL } from '../lib/api.js';
