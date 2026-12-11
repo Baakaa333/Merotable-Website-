@@ -1,3 +1,6 @@
+/**
+ * Shared backend utilities including HttpError, async route wrapper, slugifier, and token generator.
+ */
 import crypto from 'crypto';
 
 export const asyncHandler = (fn) => (req, res, next) => Promise.resolve(fn(req, res, next)).catch(next);
