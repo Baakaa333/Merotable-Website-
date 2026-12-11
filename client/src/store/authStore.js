@@ -1,3 +1,6 @@
+/**
+ * Per-tab sessionStorage Zustand store managing authenticated staff, kitchen, admin, and superadmin state.
+ */
 import { create } from 'zustand';
 import { createJSONStorage, persist } from 'zustand/middleware';
 
