@@ -1,3 +1,6 @@
+/**
+ * Lightweight Zustand notification queue powering non-blocking in-app toast feedback.
+ */
 import { create } from 'zustand';
 
 let counter = 0;
