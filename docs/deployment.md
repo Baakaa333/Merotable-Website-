@@ -19,3 +19,9 @@ Copy `client/.env.example` to `client/.env` and set `VITE_API_URL`, `VITE_SOCKET
 ## Mobile QR Testing Over HTTPS Tunnel
 
 When testing phone QR scans across isolated Wi-Fi networks, expose port `5173` with Cloudflare Tunnel (`cloudflared tunnel --url http://127.0.0.1:5173`) and include the HTTPS tunnel origin in `CLIENT_URL`.
+
+## Production Checklist
+
+- Set a strong 32+ byte random `JWT_SECRET`.
+- Configure `SUPERADMIN_EMAIL` to your authorized Google account.
+- Serve the built React bundle over HTTPS behind Nginx, Cloudflare, or Vercel and point `/api` and `/socket.io` to the Node server.
