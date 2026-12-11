@@ -1,3 +1,6 @@
+/**
+ * Floor staff endpoints for listing and acknowledging active guest table call requests.
+ */
 import { Router } from 'express';
 import StaffCall from '../models/StaffCall.js';
 import { asyncHandler, HttpError, isValidObjectId } from '../utils/helpers.js';
