@@ -1,3 +1,6 @@
+/**
+ * Menu item availability toggle routes shared between kitchen display and restaurant admin.
+ */
 import { Router } from 'express';
 import MenuItem from '../models/MenuItem.js';
 import { asyncHandler, HttpError, isValidObjectId } from '../utils/helpers.js';
