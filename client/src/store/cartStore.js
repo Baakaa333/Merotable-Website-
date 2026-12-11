@@ -1,3 +1,6 @@
+/**
+ * Table-scoped Zustand cart store persisting guest dish selections and special notes per QR token.
+ */
 import { create } from 'zustand';
 
 /** Customer cart: { [menuItemId]: { quantity, notes } } - reset whenever the table session changes. */
