@@ -1,3 +1,6 @@
+/**
+ * Authentication routes handling staff/admin login, Google OAuth verification, and password reset codes.
+ */
 import crypto from 'crypto';
 import { Router } from 'express';
 import bcrypt from 'bcryptjs';
