@@ -1,3 +1,6 @@
+/**
+ * Role-aware route guard redirecting unauthenticated or unauthorized users to the matching login view.
+ */
 import { Navigate, useLocation } from 'react-router-dom';
 import { useAuthStore } from '../store/authStore.js';
 
