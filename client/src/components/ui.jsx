@@ -1,4 +1,7 @@
-﻿export function Spinner({ className = '' }) {
+/**
+ * Shared UI primitives including Spinner, EmptyState, StatusBadge, and metric cards.
+ */
+export function Spinner({ className = '' }) {
   return (
     <div className={`flex items-center justify-center py-16 ${className}`} role="status" aria-label="Loading">
       <div className="h-6 w-6 animate-spin rounded-full border-2 border-[#f5f5f5] border-t-[#c1121f]" />
