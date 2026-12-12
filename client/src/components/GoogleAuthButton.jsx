@@ -1,3 +1,6 @@
+/**
+ * Google Identity Services button wrapper handling GIS script loading and ID token callbacks.
+ */
 import { useEffect, useRef, useState } from 'react';
 import { toast } from '../store/toastStore.js';
 
