@@ -1,4 +1,7 @@
-﻿import { AlertCircle, CheckCircle2, Info, X } from 'lucide-react';
+/**
+ * Floating toast notification renderer subscribed to toastStore feedback events.
+ */
+import { AlertCircle, CheckCircle2, Info, X } from 'lucide-react';
 import { useToastStore } from '../store/toastStore.js';
 
 const STYLES = {
