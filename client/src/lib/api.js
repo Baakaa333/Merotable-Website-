@@ -1,3 +1,6 @@
+/**
+ * Preconfigured Axios client attaching per-tab JWT headers and normalizing API error messages.
+ */
 import axios from 'axios';
 import { useAuthStore } from '../store/authStore.js';
 
