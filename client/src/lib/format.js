@@ -1,3 +1,6 @@
+/**
+ * Formatting helpers for currency display, relative timestamps, and elapsed order durations.
+ */
 export const formatMoney = (amount, currency = 'NPR') =>
   `${currency} ${Number(amount || 0).toLocaleString(undefined, { maximumFractionDigits: 2 })}`;
 
