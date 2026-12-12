@@ -1,4 +1,7 @@
-﻿import { useEffect } from 'react';
+/**
+ * Accessible modal dialog and ConfirmDialog components replacing native browser prompts.
+ */
+import { useEffect } from 'react';
 import { X } from 'lucide-react';
 
 export default function Modal({ open, onClose, title, children, variant = 'center', width = 'max-w-lg' }) {
