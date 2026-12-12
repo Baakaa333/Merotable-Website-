@@ -1,4 +1,7 @@
-﻿import { useState } from 'react';
+/**
+ * Role-aware login screen supporting staff/admin credentials and compulsory Super Admin Google Sign-In.
+ */
+import { useState } from 'react';
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import {
   ArrowRight,
