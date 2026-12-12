@@ -1,4 +1,7 @@
-﻿import { useEffect, useState } from 'react';
+/**
+ * Responsive dashboard shell providing sidebar navigation, mobile drawer, and role header controls.
+ */
+import { useEffect, useState } from 'react';
 import { NavLink, useNavigate } from 'react-router-dom';
 import { ChefHat, ConciergeBell, LayoutDashboard, LogOut, Menu, Volume2, VolumeX, X } from 'lucide-react';
 import Logo from './Logo.jsx';
