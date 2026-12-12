@@ -1,3 +1,6 @@
+/**
+ * Top-level React Router table mapping public pages, guest QR ordering, and role-protected dashboards.
+ */
 import { useEffect } from 'react';
 import { Navigate, Route, Routes } from 'react-router-dom';
 import api from './lib/api.js';
