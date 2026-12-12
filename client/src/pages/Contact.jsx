@@ -1,4 +1,7 @@
-﻿import { useEffect, useState } from 'react';
+/**
+ * Public restaurant onboarding inquiry page displaying live social channels and lead submission form.
+ */
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowLeft,
