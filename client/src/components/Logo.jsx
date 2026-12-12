@@ -1,3 +1,6 @@
+/**
+ * Reusable MeroTable brand mark component supporting light, dark, and compact navbar variants.
+ */
 import { Link } from 'react-router-dom';
 
 export default function Logo({ to = '/', dark = false, size = 'md' }) {
