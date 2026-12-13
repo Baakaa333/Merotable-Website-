@@ -2,7 +2,11 @@
   "name": "merotable-client",
   "private": true,
   "version": "1.0.0",
+  "description": "MeroTable - React + Vite frontend for QR restaurant ordering and management",
   "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
