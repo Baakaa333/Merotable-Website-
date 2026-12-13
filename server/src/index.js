@@ -17,10 +17,13 @@ import superAdminRoutes from './routes/superadmin.js';
 const app = express();
 const server = http.createServer(app);
 
+app.disable('x-powered-by');
 app.use(cors({ origin: corsOrigin, credentials: true }));
 app.use(express.json({ limit: '5mb' }));
 
-app.get('/api/health', (req, res) => res.json({ status: 'ok', app: 'MeroTable' }));
+app.get('/api/health', (req, res) =>
+  res.json({ status: 'ok', app: 'MeroTable', timestamp: new Date().toISOString() })
+);
 
 app.use('/api/auth', authRoutes);
 app.use('/api/public', publicRoutes);
