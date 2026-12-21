@@ -6,3 +6,4 @@
 - `2026-12-19T17:50:57Z` **chore(docs)**: document half-open reservation overlap boundary (#04)
 - `2026-12-20T01:00:00Z` **chore(docs)**: record NPR currency rounding precision check (#01)
 - `2026-12-20T11:55:19Z` **chore(docs)**: note pagination maxLimit guard verification (#02)
+- `2026-12-21T00:20:00Z` **test(server)**: record server helper unit assertion check (#01)
