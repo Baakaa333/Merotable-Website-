@@ -19,3 +19,4 @@
 - `2026-12-22T04:11:57Z` **chore(docs)**: record table turnover rounding review note (#04)
 - `2026-12-22T05:31:17Z` **chore(docs)**: log CSV formula prefix sanitization check (#05)
 - `2026-12-22T06:52:36Z` **chore(docs)**: note KDS ticket age threshold calibration (#06)
+- `2026-12-22T08:12:55Z` **chore(docs)**: document half-open reservation overlap boundary (#07)
