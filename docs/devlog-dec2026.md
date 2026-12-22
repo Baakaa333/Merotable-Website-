@@ -17,3 +17,4 @@
 - `2026-12-22T01:30:19Z` **test(server)**: record server helper unit assertion check (#02)
 - `2026-12-22T02:50:38Z` **docs(realtime)**: log socket reconnect backoff review checkpoint (#03)
 - `2026-12-22T04:11:57Z` **chore(docs)**: record table turnover rounding review note (#04)
+- `2026-12-22T05:31:17Z` **chore(docs)**: log CSV formula prefix sanitization check (#05)
