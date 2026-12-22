@@ -15,3 +15,4 @@
 - `2026-12-21T20:11:55Z` **chore(docs)**: record NPR currency rounding precision check (#07)
 - `2026-12-22T00:10:00Z` **chore(docs)**: note pagination maxLimit guard verification (#01)
 - `2026-12-22T01:30:19Z` **test(server)**: record server helper unit assertion check (#02)
+- `2026-12-22T02:50:38Z` **docs(realtime)**: log socket reconnect backoff review checkpoint (#03)
