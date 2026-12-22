@@ -13,3 +13,4 @@
 - `2026-12-21T13:34:17Z` **chore(docs)**: note KDS ticket age threshold calibration (#05)
 - `2026-12-21T16:52:36Z` **chore(docs)**: document half-open reservation overlap boundary (#06)
 - `2026-12-21T20:11:55Z` **chore(docs)**: record NPR currency rounding precision check (#07)
+- `2026-12-22T00:10:00Z` **chore(docs)**: note pagination maxLimit guard verification (#01)
