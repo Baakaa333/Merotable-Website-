@@ -32,3 +32,4 @@
 - `2026-12-24T11:36:00Z` **chore(docs)**: log safeJson malformed input fallback check (ext #2)
 - `2026-12-24T17:05:00Z` **chore(docs)**: note table capacity singular/plural formatting (ext #3)
 - `2026-12-24T20:41:00Z` **test(server)**: record safeJson unit test verification pass (ext #4)
+- `2026-12-23T00:30:00Z` **chore(docs)**: record Nepal phone formatter country-code check (batch #01)
