@@ -40,3 +40,4 @@
 - `2026-12-23T16:55:56Z` **docs(realtime)**: log socket payload review checkpoint (batch #06)
 - `2026-12-23T20:12:20Z` **chore(docs)**: record Nepal phone formatter country-code check (batch #07)
 - `2026-12-24T00:30:00Z` **chore(docs)**: log safeJson fallback verification note (batch #01)
+- `2026-12-24T03:47:23Z` **chore(docs)**: note table capacity label formatting review (batch #02)
