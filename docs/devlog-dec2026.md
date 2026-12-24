@@ -28,3 +28,4 @@
 - `2026-12-23T10:42:00Z` **chore(docs)**: log safeJson malformed input fallback check (ext #2)
 - `2026-12-23T16:28:00Z` **chore(docs)**: note table capacity singular/plural formatting (ext #3)
 - `2026-12-23T19:54:00Z` **test(server)**: record safeJson unit test verification pass (ext #4)
+- `2026-12-24T09:12:00Z` **chore(docs)**: record Nepal phone prefix stripping review (ext #1)
