@@ -48,3 +48,4 @@
 - `2026-12-24T20:12:20Z` **chore(docs)**: log safeJson fallback verification note (batch #07)
 - `2026-12-25T00:15:00Z` **chore(docs)**: note table capacity label formatting review (batch #01)
 - `2026-12-25T01:16:23Z` **test(server)**: record safeJson unit assertion pass (batch #02)
+- `2026-12-25T02:17:46Z` **docs(admin)**: note dashboard helper consistency review (batch #03)
